@@ -26,10 +26,11 @@ export default function Hero() {
           viewBox="0 0 1440 120"
           fill="none"
           xmlns="http://www.w3.org/2000/svg"
-          className="w-full"
+          className="w-full wave-animation"
+          preserveAspectRatio="none"
         >
           <path
-            d="M0 80 C360 120 1080 40 1440 80 L1440 120 L0 120 Z"
+            d="M0 60 C240 100 480 20 720 60 C960 100 1200 20 1440 60 L1440 120 L0 120 Z"
             fill="white"
           />
         </svg>

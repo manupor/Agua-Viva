@@ -82,10 +82,10 @@ export default function Footer() {
             <div className="mt-6 flex items-center gap-2 text-sm text-white/60">
               <Mail className="w-4 h-4 text-agua-light" />
               <a
-                href="mailto:dtilka@gmail.com"
+                href="mailto:iglecomunidadaguaviva@gmail.com"
                 className="hover:text-agua-light transition-colors"
               >
-                dtilka@gmail.com
+                iglecomunidadaguaviva@gmail.com
               </a>
             </div>
           </div>

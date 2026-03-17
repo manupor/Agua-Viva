@@ -87,7 +87,7 @@ export default function About() {
           <div className="relative">
             <div className="rounded-3xl overflow-hidden shadow-2xl">
               <img
-                src="https://images.unsplash.com/photo-1609234656388-0ff363383899?w=800&q=80"
+                src="/480522383_543106322074747_4307430124452126148_n.jpg"
                 alt="Comunidad Agua Viva"
                 className="w-full h-80 object-cover"
               />

@@ -1,5 +1,5 @@
 import React, { useState, useEffect } from 'react'
-import { Menu, X, Droplets, Globe } from 'lucide-react'
+import { Menu, X, Globe } from 'lucide-react'
 import { useLanguage } from '../context/LanguageContext'
 
 export default function Navbar() {
@@ -42,27 +42,15 @@ export default function Navbar() {
         <a
           href="#inicio"
           onClick={(e) => handleLink(e, '#inicio')}
-          className="flex items-center gap-2 group"
+          className="flex items-center group"
         >
-          <div className="w-9 h-9 bg-gradient-to-br from-agua to-primary-700 rounded-full flex items-center justify-center shadow-md">
-            <Droplets className="w-5 h-5 text-white" />
-          </div>
-          <div className="leading-tight">
-            <span
-              className={`block text-sm font-bold tracking-wide transition-colors ${
-                scrolled ? 'text-primary-900' : 'text-white'
-              }`}
-            >
-              Agua Viva
-            </span>
-            <span
-              className={`block text-xs tracking-widest uppercase transition-colors ${
-                scrolled ? 'text-agua-dark' : 'text-agua-light'
-              }`}
-            >
-              {t('Community', 'Comunidad')}
-            </span>
-          </div>
+          <img
+            src="/logo.png"
+            alt="Agua Viva"
+            className={`h-10 w-auto object-contain transition-all duration-500 ${
+              scrolled ? '' : 'brightness-0 invert'
+            }`}
+          />
         </a>
 
         <nav className="hidden md:flex items-center gap-1">

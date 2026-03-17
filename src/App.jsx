@@ -8,6 +8,7 @@ import Leadership from './components/Leadership'
 import JoinUs from './components/JoinUs'
 import Offerings from './components/Offerings'
 import Contact from './components/Contact'
+import Gallery from './components/Gallery'
 import Footer from './components/Footer'
 
 export default function App() {
@@ -19,6 +20,7 @@ export default function App() {
         <Hero />
         <Services />
         <About />
+        <Gallery />
         <Leadership />
         <JoinUs />
         <Offerings />

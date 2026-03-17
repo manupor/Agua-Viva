@@ -10,6 +10,18 @@ export default function Contact() {
 
   const handleSubmit = (e) => {
     e.preventDefault()
+    
+    // Create mailto link with form data
+    const subject = encodeURIComponent(t('Contact from website', 'Contacto desde la página web'))
+    const body = encodeURIComponent(
+      `${t('Name', 'Nombre')}: ${form.name}\n${t('Email', 'Correo')}: ${form.email}\n\n${t('Message', 'Mensaje')}:\n${form.message}`
+    )
+    const mailtoLink = `mailto:iglecomunidadaguaviva@gmail.com?subject=${subject}&body=${body}`
+    
+    // Open email client
+    window.location.href = mailtoLink
+    
+    // Show success message
     setSent(true)
   }
 
@@ -45,7 +57,7 @@ export default function Contact() {
               {
                 icon: Mail,
                 title: t('Email', 'Correo Electrónico'),
-                lines: ['dtilka@gmail.com'],
+                lines: ['iglecomunidadaguaviva@gmail.com'],
               },
             ].map((item) => {
               const Icon = item.icon

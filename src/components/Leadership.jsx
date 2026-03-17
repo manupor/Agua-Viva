@@ -22,7 +22,7 @@ export default function Leadership() {
             <div className="grid md:grid-cols-5">
               <div className="md:col-span-2 relative min-h-72">
                 <img
-                  src="https://images.unsplash.com/photo-1511632765486-a01980e01a18?w=600&q=80"
+                  src="/Pastors.jpg"
                   alt="Familia Álvarez"
                   className="w-full h-full object-cover"
                 />
